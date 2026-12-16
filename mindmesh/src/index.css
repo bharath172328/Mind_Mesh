@@ -1,0 +1,183 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #f0efff;
+  background: #090b14;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #090b14;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #9b8cff;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #7666db;
+  color: #ffffff;
+}
+
+/* Knowledge concept cards */
+.react-flow__node-default {
+  color: #ffffff !important;
+  border-radius: 12px;
+  border: 1px solid #8e7cf0;
+  background: linear-gradient(135deg, #201d3d, #121628);
+  padding: 13px 19px;
+  min-width: 125px;
+  text-align: center;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 6px 24px #0005, 0 0 14px #8e7cf018;
+  transition:
+    box-shadow 0.25s ease,
+    transform 0.25s ease,
+    opacity 0.25s ease;
+}
+
+/* Keep concept text white */
+.react-flow__node-default,
+.react-flow__node-default div,
+.react-flow__node-default span,
+.react-flow__node-default p {
+  color: #ffffff !important;
+}
+
+.react-flow__node-default:hover {
+  box-shadow: 0 0 0 2px #9b8cff40, 0 0 24px #8e7cf040;
+  transform: translateY(-2px);
+}
+
+.react-flow__node-default.selected {
+  border-color: #b4a7ff;
+  box-shadow: 0 0 0 2px #9b8cff55, 0 0 28px #8e7cf060;
+}
+
+/* Connection handles */
+.react-flow__handle {
+  width: 8px;
+  height: 8px;
+  background: #a99bff;
+  border: 2px solid #111326;
+}
+
+/* Connection lines */
+.react-flow__edge-path {
+  stroke: #8276d9;
+  stroke-width: 1.8;
+}
+
+.react-flow__edge-text {
+  fill: #d7d1ff;
+  font-size: 11px;
+}
+
+/* Zoom controls */
+.react-flow__controls {
+  overflow: hidden;
+  border: 1px solid #2b2b45;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px #0003;
+}
+
+.react-flow__controls-button {
+  background: #15172a;
+  fill: #d9d5ff;
+  border-bottom: 1px solid #2b2b45;
+}
+
+.react-flow__controls-button:hover {
+  background: #272442;
+}
+
+/* Mini map */
+.react-flow__minimap {
+  background: #111426;
+  border: 1px solid #30304b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.react-flow__attribution {
+  display: none;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #393653;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6255a0;
+}
+
+/* Keyboard focus */
+.react-flow__node:focus-visible {
+  outline: 2px solid #b4a7ff;
+  outline-offset: 3px;
+}
+/* MindMesh concept details page — paste at the bottom of src/index.css */
+.concept-page { max-width: 1050px; margin: 0 auto; }
+.concept-page-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; }
+.concept-detail-card { max-width: 850px; margin: 0 auto; padding: clamp(24px, 5vw, 48px); border: 1px solid rgba(155, 140, 255, .24); border-radius: 24px; background: radial-gradient(circle at 100% 0%, rgba(122, 102, 230, .14), transparent 32%), linear-gradient(145deg, rgba(28, 29, 54, .96), rgba(14, 18, 34, .98)); box-shadow: 0 24px 80px rgba(0, 0, 0, .24); color: #fff; }
+.concept-detail-topline { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 28px; }
+.concept-detail-icon { width: 58px; height: 58px; display: grid; place-items: center; color: var(--node-color); border: 1px solid var(--node-color); border-radius: 18px; background: color-mix(in srgb, var(--node-color) 12%, transparent); box-shadow: 0 0 30px color-mix(in srgb, var(--node-color) 20%, transparent); }
+.concept-detail-card .eyebrow { display: flex; align-items: center; gap: 8px; color: #b7aaff; font-size: 11px; font-weight: 700; letter-spacing: 1.7px; margin: 0 0 12px; }
+.concept-detail-card h1 { color: #fff; font-size: clamp(30px, 5vw, 46px); line-height: 1.15; letter-spacing: -1.4px; margin: 0; overflow-wrap: anywhere; }
+.concept-detail-divider { height: 1px; margin: 28px 0; background: linear-gradient(90deg, rgba(155, 140, 255, .65), rgba(155, 140, 255, .03)); }
+.concept-detail-card h3 { margin: 0 0 12px; color: #f5f4ff; font-size: 16px; }
+.concept-description { color: #e1e2f2; font-size: 16px; line-height: 1.9; white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; }
+.concept-detail-meta { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 30px; }
+.concept-detail-meta > div { min-width: 0; padding: 16px; border: 1px solid rgba(255, 255, 255, .08); border-radius: 14px; background: rgba(255, 255, 255, .035); }
+.concept-detail-meta span { display: block; color: #9da2bd; font-size: 12px; margin-bottom: 8px; }
+.concept-detail-meta strong { display: block; color: #fff; font-size: 14px; overflow-wrap: anywhere; }
+.concept-related-section { margin-top: 34px; }
+.concept-related-list { display: grid; gap: 10px; }
+.concept-related-item { display: flex; align-items: center; gap: 12px; width: 100%; padding: 14px; border: 1px solid rgba(255, 255, 255, .09); border-radius: 13px; background: rgba(255, 255, 255, .035); color: #fff; text-align: left; cursor: pointer; transition: border-color .2s ease, transform .2s ease, background .2s ease; }
+.concept-related-item:hover { transform: translateY(-2px); border-color: rgba(155, 140, 255, .55); background: rgba(155, 140, 255, .08); }
+.related-node-dot { flex: 0 0 10px; width: 10px; height: 10px; border-radius: 50%; background: var(--node-color); box-shadow: 0 0 14px var(--node-color); }
+.related-node-text { flex: 1; min-width: 0; }
+.related-node-text strong, .related-node-text small { display: block; }
+.related-node-text strong { font-size: 14px; overflow-wrap: anywhere; }
+.related-node-text small { margin-top: 4px; color: #a8abc5; font-size: 12px; }
+@media (max-width: 640px) { .concept-page-toolbar { align-items: stretch; flex-direction: column; } .concept-page-toolbar button { justify-content: center; } .concept-detail-card { border-radius: 18px; } .concept-detail-meta { grid-template-columns: 1fr; } }
